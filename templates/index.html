@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{{ project_name }}</title>
+    <link rel="stylesheet" href="{{ url_for('static', path='/css/styles.css') }}">
+</head>
+<body>
+    <main class="hero">
+        <section class="hero__panel">
+            <p class="eyebrow">Fase 2 completada</p>
+            <h1>{{ project_name }}</h1>
+            <p class="lead">
+                Estructura base lista para continuar con el modelo de datos, el CRUD y la interfaz operativa.
+            </p>
+            <div class="stack">
+                <span>FastAPI</span>
+                <span>Jinja2</span>
+                <span>SQLAlchemy</span>
+                <span>SQLite / PostgreSQL</span>
+            </div>
+        </section>
+    </main>
+</body>
+</html>
